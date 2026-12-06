@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shagithya | Personal Portfolio</title>
+  <meta name="description" content="Shagithya is a passionate learner and aspiring professional with GCE O/L and A/L qualifications and diplomas in English and Information Technology." />
+  <meta name="theme-color" content="#fbf8f4" />
+  <meta property="og:title" content="Shagithya | Personal Portfolio" />
+  <meta property="og:description" content="A passionate learner and aspiring professional." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Shagithya, home">Shagithya<span>.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <i data-lucide="menu"></i>
+      </button>
+      <nav aria-label="Main">
+        <ul class="nav__links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact" class="nav__cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="blob blob--pink" aria-hidden="true"></div>
+      <div class="blob blob--lavender" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="eyebrow">Welcome to my portfolio</p>
+          <h1>Hello, I'm <em>Shagithya</em></h1>
+          <p class="hero__subtitle">A Passionate Learner | Aspiring Professional</p>
+          <p class="hero__intro">
+            I'm enthusiastic about learning, exploring technology, and growing as a person every day.
+            I enjoy picking up new skills and turning curiosity into steady progress.
+          </p>
+          <div class="hero__actions">
+            <a href="#about" class="btn btn--primary">View My Profile <i data-lucide="arrow-right"></i></a>
+            <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" style="--delay:.15s">
+          <div class="avatar">
+            <div class="avatar__ring" aria-hidden="true"></div>
+            <img src="ss.png" alt="Portrait of Shagithya" />
+            <div class="avatar__chip avatar__chip--one"><i data-lucide="graduation-cap"></i> Learner</div>
+            <div class="avatar__chip avatar__chip--two"><i data-lucide="sparkles"></i> Curious</div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About"><i data-lucide="chevron-down"></i></a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="section__head reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>A little about <em>me</em></h2>
+        </div>
+        <div class="about__card reveal" style="--delay:.1s">
+          <i data-lucide="quote" class="about__quote" aria-hidden="true"></i>
+          <p>
+            I am Shagithya, a motivated and enthusiastic individual who is passionate about learning new skills
+            and exploring new opportunities. I have completed my education in GCE Ordinary Level and GCE Advanced
+            Level, along with diplomas in English and Information Technology. I am always eager to improve my
+            knowledge, develop my skills, and grow professionally.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section--tint" id="education">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow">Education &amp; Qualifications</p>
+          <h2>My learning <em>journey</em></h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <article class="card">
+              <div class="card__icon"><i data-lucide="book-open"></i></div>
+              <h3>GCE Ordinary Level (O/L)</h3>
+              <p class="placeholder">Institution &amp; year — add your details</p>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <article class="card">
+              <div class="card__icon"><i data-lucide="library"></i></div>
+              <h3>GCE Advanced Level (A/L)</h3>
+              <p class="placeholder">Institution &amp; year — add your details</p>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <article class="card">
+              <div class="card__icon"><i data-lucide="languages"></i></div>
+              <h3>Diploma in English</h3>
+              <p class="placeholder">Institution &amp; year — add your details</p>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <article class="card">
+              <div class="card__icon"><i data-lucide="laptop"></i></div>
+              <h3>Diploma in Information Technology</h3>
+              <p class="placeholder">Institution &amp; year — add your details</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>What I <em>bring</em></h2>
+          <p class="section__sub">Edit the list in <code>script.js</code> to add, remove or rename skills.</p>
+        </div>
+        <ul class="skills" id="skillsGrid" aria-label="Skills"></ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--tint" id="contact">
+      <div class="container contact">
+        <div class="contact__info reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's <em>connect</em></h2>
+          <p class="section__sub">I'd love to hear from you. Send a message or reach out through any of the channels below.</p>
+
+          <ul class="contact__list">
+            <li><span class="card__icon"><i data-lucide="mail"></i></span>
+              <div><small>Email</small><a href="mailto:your.email@example.com">shagithyashagii@gmail.com</a></div></li>
+            <li><span class="card__icon"><i data-lucide="phone"></i></span>
+              <div><small>Phone</small><a href="tel:+94000000000">+94 765422211</a></div></li>
+            <li><span class="card__icon"><i data-lucide="linkedin"></i></span>
+              <div><small>LinkedIn</small><a href="#" target="_blank" rel="noopener noreferrer">linkedin.com/in/your-profile</a></div></li>
+          </ul>
+
+          <div class="socials" aria-label="Social media links">
+            <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin"></i></a>
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook"></i></a>
+            <a href="#" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i data-lucide="github"></i></a>
+          </div>
+        </div>
+
+        <form class="form reveal" id="contactForm" style="--delay:.1s" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name" />
+            <small class="field__error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+            <small class="field__error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" required placeholder="What's this about?" />
+            <small class="field__error" aria-live="polite"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Write your message..."></textarea>
+            <small class="field__error" aria-live="polite"></small>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Message <i data-lucide="send"></i></button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Shagithya. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+</body>
+</html>
